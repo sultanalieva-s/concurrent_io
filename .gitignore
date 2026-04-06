@@ -1,0 +1,4 @@
+downloaded/
+downloads_via_threadpool/
+.venv/
+.idea/

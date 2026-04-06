@@ -2,3 +2,4 @@ downloaded/
 downloads_via_threadpool/
 .venv/
 .idea/
+__pycache__
